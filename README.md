@@ -91,3 +91,16 @@ MetroMart Kenya Ltd is a fictional business. All project data is simulated and u
 **Project:** Power BI Financial & Business Performance Analytics
 
 **Portfolio Focus:** Accounting, Finance, Data Analytics and Business Intelligence.
+
+
+## 8. Project Files and Downloads
+
+### Dashboard Preview
+
+![MetroMart Executive Dashboard](MetroMart-Executive-Dashboard.png)
+
+### Power BI Report
+
+[Download the Interactive Power BI Dashboard](MetroMart-Kenya-Financial-Dashboard.pbix)
+
+The Power BI file can be downloaded and opened using Microsoft Power BI Desktop.
